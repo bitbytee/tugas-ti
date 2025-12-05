@@ -1,0 +1,115 @@
+body {
+    background: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {background: linear-gradient(45deg, #ff66c4, #b266ff);
+  padding: 25px;
+  text-align: center;
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+table {
+    background: white;
+}
+button {
+    background: rgb(255, 0, 128);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+img {
+    width: 200px;
+    border-radius: 10px;     
+}
+
+p {
+    background: white;
+    padding: 10px;      
+    margin: 20px 0;
+    text-align: center;     
+}
+n table {
+    border: 2px solid black;
+    border-collapse: collapse;  
+
+th, td {
+    border: 1px solid gray;
+    padding: 8px;
+}
+a {
+color: blue;
+text-decoration: none;
+transition: 0.3s;
+}
+background:white;
+padding: 20px;
+width: 300px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(239, 0, 0, 0.2);
+}
+a:hover {
+color: red;
+font-size: 18px;
+}
+body {
+font-family: 'Poppins', sans-serif;
+}
+a{background: white;
+padding: 20px;
+width: 300px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+:root {
+  --pink: #ffb6c1;
+  --soft-pink: #ffe4ec;
+  --lavender: #dcd6ff;
+  --cream: #fff8e1;
+  --dark: #333;
+}
+
+body {
+  background: var(--soft-pink);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffe4ec;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background: linear-gradient(45deg, #ff66c4, #b266ff);
+  padding: 25px;
+  text-align: center;
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+
+.card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+p{text-align: center;
+margin-left: cm;
+margin-right: 1cm;}
+table {margin-right: 1cm;}
